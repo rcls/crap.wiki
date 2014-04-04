@@ -1,0 +1,7 @@
+The README says:
+
+“Currently, all CVS access is done with '-kk'.”
+
+Shouldn’t it be enough to just drop this line from crap-clone.c to use the default from the ,v file?
+
+  227                  "Argument -kk\n"
